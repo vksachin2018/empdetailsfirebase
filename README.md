@@ -378,7 +378,8 @@ public class MainActivity extends AppCompatActivity {
 
 <img width="1920" height="1080" alt="Screenshot (672)" src="https://github.com/user-attachments/assets/4e513f47-19a9-4bb6-98a1-0846fb42e896" />
 
-<img width="1920" height="1080" alt="Screenshot (681)" src="https://github.com/user-attachments/assets/ce410a43-a0b1-44b2-a930-c26ef4f397fa" />
+<img width="1600" height="896" alt="1a" src="https://github.com/user-attachments/assets/0ca08603-e396-49c2-b1bd-4879fe726886" />
+
 
 <img width="1920" height="1080" alt="Screenshot (683)" src="https://github.com/user-attachments/assets/31e8d1a4-72e7-4e8d-9425-f991a58dbc5c" />
 
